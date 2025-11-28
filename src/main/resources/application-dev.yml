@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/maddyDB
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  data:
+    redis:
+      # Hostname where your Redis server is running
+      host: localhost
+      # Default Redis port
+      port: 6379
+      # Optional: Password if your Redis is secured
+      # password: your-redis-password
+      # Recommended client for high traffic due to its non-blocking nature
+      client-type: lettuce
